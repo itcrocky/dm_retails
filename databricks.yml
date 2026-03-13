@@ -1,0 +1,19 @@
+# This is a Databricks asset bundle definition for dm_retails.
+# The Databricks extension requires databricks.yml configuration file.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+
+bundle:
+  name: dm_retails
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-67a620b9-41f4.cloud.databricks.com
+
+  ## Optionally, there could be 'staging' or 'prod' targets here.
+  #
+  # prod:
+  #   workspace:
+  #     host: https://dbc-67a620b9-41f4.cloud.databricks.com

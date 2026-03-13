@@ -1,0 +1,14 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python3 -m pip install pandas numpy$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python3 script/data_profiling\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    },
+    "jupyter.interactiveWindow.cellMarker.codeRegex": "^# COMMAND ----------|^# Databricks notebook source|^(#\\s*%%|#\\s*\\<codecell\\>|#\\s*In\\[\\d*?\\]|#\\s*In\\[ \\])",
+    "jupyter.interactiveWindow.cellMarker.default": "# COMMAND ----------"
+}
